@@ -57,7 +57,21 @@ class _LoginScreenState extends State<LoginScreen> {
               icon: Icons.lock,
               obscureText: true,
             ),
-            const SizedBox(height: 16.0),
+            const SizedBox(height: 8.0),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                TextButton(
+                  onPressed: () {
+                    Navigator.pushNamed(context, '/forgotPassword');
+                  },
+                  style: TextButton.styleFrom(foregroundColor: Colors.blue),
+                  child: const Text('Forgot Password?'),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            // Login button
             UIHelper.CustomButton(() {
               login(context,emailController.text.trim(), passwordController.text.trim());
             }, 'Login'),

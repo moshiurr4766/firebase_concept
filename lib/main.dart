@@ -1,6 +1,7 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_project/page/home.dart';
 import 'package:firebase_project/user_auth/CheckUser.dart';
+import 'package:firebase_project/user_auth/forgotpass.dart';
 import 'package:firebase_project/user_auth/login.dart';
 import 'package:firebase_project/user_auth/signup.dart';
 import 'package:flutter/material.dart';
@@ -31,6 +32,7 @@ MyApp({super.key});
         '/signup':(context) => const SignUpScreen(),
         '/home':(context) => const HomeScreen(),
         '/':(context) => const Checkuser(),
+        '/forgotPassword':(context) => const ForgotPassword(),
       },
     );
   }
