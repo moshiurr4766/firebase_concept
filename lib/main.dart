@@ -1,5 +1,6 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_project/page/home.dart';
+import 'package:firebase_project/user_auth/CheckUser.dart';
 import 'package:firebase_project/user_auth/login.dart';
 import 'package:firebase_project/user_auth/signup.dart';
 import 'package:flutter/material.dart';
@@ -24,11 +25,12 @@ MyApp({super.key});
     
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      initialRoute: '/login',
+      initialRoute: '/',
       routes:{
         '/login':(context) => const LoginScreen(),
         '/signup':(context) => const SignUpScreen(),
         '/home':(context) => const HomeScreen(),
+        '/':(context) => const Checkuser(),
       },
     );
   }
