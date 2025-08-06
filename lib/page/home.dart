@@ -30,7 +30,19 @@ class _HomeScreenState extends State<HomeScreen> {
               onPressed: () {
                 logout();
               },
-              child: Text("Logout"))
+              child: Text("Logout")),
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/phoneAuth');
+              },
+              child: Text("Phone Authentication"),),
+              const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                
+              },
+              child: Text("Test"),)
           ],
         )
       ),
